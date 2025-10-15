@@ -1,0 +1,16 @@
+{
+  "name": "divine-sisters-yamaha-bot",
+  "version": "1.0.0",
+  "description": "Discord -> Roblox ranking bot (noblox.js)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy-commands": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1",
+    "express": "^4.19.2",
+    "noblox.js": "^6.0.2"
+  }
+}
